@@ -24,6 +24,7 @@
       "js": [
         "dist/chrome-browser-polyfill.js",
         "dist/single-file-bootstrap.js",
+        "dist/extension-core.js",
         "dist/single-file.js"
       ],
       "all_frames": false
