@@ -55,7 +55,7 @@
 
 2. Capture the page by executing the code below in the [content script](https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/Content_scripts) of the tab where SingleFile has been injected.
 ```js
-const { content, title, filename } = await singlefile.getPageData({
+const { content, title, filename } = await extension.getPageData({
   removeHiddenElements: true,
   removeUnusedStyles: true,
   removeUnusedFonts: true,
