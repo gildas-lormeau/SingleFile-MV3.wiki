@@ -71,7 +71,7 @@ const { content, title, filename } = await extension.getPageData({
 });
 ```
  * arguments
-    - `options` is an object containing the options to pass to SingleFile.
+    - `options` is an object containing the options to pass to SingleFile Lite.
  * return
     - A promise which is resolved to an object containing the following properties: 
       * `content`: HTML content of the page
