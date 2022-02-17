@@ -1,4 +1,4 @@
-1. Create a [`manifest.json`](https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/Anatomy_of_a_WebExtension#manifest.json) file containing the content below. Copy the JavaScript files from the `dist` folder present in the manifest.
+1. Create a [`manifest.json`](https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/Anatomy_of_a_WebExtension#manifest.json) file containing the content below. Copy the JavaScript files from the `lib` folder present in the manifest.
 ```json
 {
   ...
@@ -9,9 +9,9 @@
       ],
       "run_at": "document_start",
       "js": [
-        "dist/chrome-browser-polyfill.js",
-        "dist/single-file-frames.js",
-        "dist/extension-frames.js"
+        "lib/chrome-browser-polyfill.js",
+        "lib/single-file-frames.js",
+        "lib/extension-frames.js"
       ],
       "all_frames": true,
       "match_about_blank": true
@@ -22,16 +22,16 @@
       ],
       "run_at": "document_start",
       "js": [
-        "dist/chrome-browser-polyfill.js",
-        "dist/single-file-bootstrap.js",
-        "dist/extension-core.js",
-        "dist/single-file.js"
+        "lib/chrome-browser-polyfill.js",
+        "lib/single-file-bootstrap.js",
+        "lib/extension-core.js",
+        "lib/single-file.js"
       ],
       "all_frames": false
     }
   ],
   "background": {
-    "service_worker": "dist/single-file-background.js"
+    "service_worker": "lib/single-file-background.js"
   },
   "web_accessible_resources": [
     {
@@ -39,8 +39,8 @@
         "<all_urls>"
       ],
       "resources": [
-        "dist/web/hooks/hooks-web.js",
-        "dist/web/hooks/hooks-frames-web.js"
+        "lib/web/hooks/hooks-web.js",
+        "lib/web/hooks/hooks-frames-web.js"
       ]
     }
   ],
