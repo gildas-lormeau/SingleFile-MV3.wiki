@@ -47,10 +47,19 @@
     "service_worker": "/lib/single-file-background.js"
   },
   "web_accessible_resources": [
-    "lib/single-file-hooks-frames.js"
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "resources": [
+        "lib/single-file-hooks-frames.js"
+      ]
+    }
   ],
   "permissions": [
     "activeTab",
+  ],
+  "host_permissions": [
     "<all_urls>"
   ]
 }
