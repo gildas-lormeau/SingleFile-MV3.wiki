@@ -56,7 +56,7 @@
 }
 ```
 
-2. You can replace `/lib/single-file-background.js` with your background script and import `/lib/single-file-background.js` in your script.
+2. You can replace `/lib/single-file-background.js` with your [background script](https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/Background_scripts) and import `/lib/single-file-background.js` in your script.
 
 3. Capture the page by executing the code below in the [content script](https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/Content_scripts) of the tab where SingleFile has been injected.
 ```js
