@@ -9,7 +9,6 @@
       ],
       "run_at": "document_start",
       "js": [
-        "lib/chrome-browser-polyfill.js",
         "lib/single-file-frames.js",
         "lib/single-file-extension-frames.js"
       ],
@@ -35,7 +34,6 @@
       ],
       "run_at": "document_start",
       "js": [
-        "lib/chrome-browser-polyfill.js",
         "lib/single-file-bootstrap.js",
         "lib/single-file-extension-core.js",
         "lib/single-file.js"
@@ -91,6 +89,3 @@ const { content, title, filename } = await extension.getPageData({
       * `content`: HTML content of the page
       * `title`: tile of the page
       * `filename`: filename (if the option `filenameTemplate` is defined)
-
-4. Notes
- * If your project already includes a polyfill of the [API for WebExtensions](https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/API) for Chromium-based browsers then you can omit the `lib/chrome-browser-polyfill.js` scripts in the `manifest.json` file.
