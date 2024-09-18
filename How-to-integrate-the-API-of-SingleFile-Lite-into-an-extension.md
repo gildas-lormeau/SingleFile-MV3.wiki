@@ -9,13 +9,15 @@
       ],
       "run_at": "document_start",
       "js": [
+        "lib/chrome-browser-polyfill.js",
         "lib/single-file-frames.js",
         "lib/single-file-extension-frames.js"
       ],
       "all_frames": true,
       "match_about_blank": true,
       "match_origin_as_fallback": true
-    }, {
+    },
+    {
       "matches": [
         "<all_urls>"
       ],
@@ -34,11 +36,11 @@
       ],
       "run_at": "document_start",
       "js": [
+        "lib/chrome-browser-polyfill.js",
         "lib/single-file-bootstrap.js",
-        "lib/single-file-extension-core.js",
-        "lib/single-file.js"
-      ],
-      "all_frames": false
+        "/lib/single-file.js", // can be injected later with `chrome.scripting.executeScript`
+        "/lib/single-file-extension-core.js", // can be injected later with `chrome.scripting.executeScript`
+      ]
     }
   ],
   "background": {
@@ -50,7 +52,9 @@
         "<all_urls>"
       ],
       "resources": [
-        "lib/single-file-hooks-frames.js"
+        "lib/single-file-hooks-frames.js",
+        "lib/single-file-zip.min.js",
+        "lib/single-file-z-worker.js"
       ]
     }
   ],
