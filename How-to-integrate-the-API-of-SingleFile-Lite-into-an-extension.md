@@ -39,7 +39,7 @@
         "lib/chrome-browser-polyfill.js",
         "lib/single-file-bootstrap.js",
         "lib/single-file.js", // can be injected later with `chrome.scripting.executeScript`
-        "lib/single-file-extension-core.js", // can be injected later with `chrome.scripting.executeScript`
+        "lib/single-file-extension-core.js" // can be injected later with `chrome.scripting.executeScript`
       ]
     }
   ],
